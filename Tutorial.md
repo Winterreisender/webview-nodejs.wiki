@@ -55,6 +55,7 @@ node index.js
 **Step 5(Optional)**: Add a script to package.json  
 Add `"start": "node index.js"` to `package.json` so that you can start you application by `npm start`
 
+# Usage
 
 ## Basic Usage
 
