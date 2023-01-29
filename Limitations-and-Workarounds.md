@@ -15,3 +15,7 @@ Workaround:
     w.show();
 ```  
 Related: https://github.com/Winterreisender/webview-nodejs/discussions/7 
+
+## 2. Can not set the icon of the window
+
+Related: https://github.com/webview/webview#app-distribution
