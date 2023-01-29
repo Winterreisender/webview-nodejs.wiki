@@ -2,5 +2,16 @@
 
 Due to the limitations of webview, `setInterval` won't work after calling Webview.show(), even in Node.js Workers and other bindings.
 
-Workaround: https://github.com/Winterreisender/webview-nodejs/wiki/Limitations-and-Workarounds  
+Workaround: 
+```js
+    let w = new Webview(true);
+    w.navigate("about:blank");
+    w.bind("foo", (w) => {
+        // write you setInterval code here
+        console.log("Hello");
+
+    });
+    w.init("setInterval(foo,1000)");
+    w.show();
+```  
 Related: https://github.com/Winterreisender/webview-nodejs/discussions/7 
