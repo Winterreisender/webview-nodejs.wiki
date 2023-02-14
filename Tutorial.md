@@ -7,10 +7,10 @@ This tutorial is based on webview-nodejs@0.1.3, Node.js@18.12.1 and npm@9.1.2 on
 ## Prerequisites
 
 Common:
-- Node.js 10 and later
+- Node.js 10 or later
 
 Windows:
-- [Webview 2](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
+- [Webview 2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/)
 
 Linux:
 - [webkitgtk2](https://webkitgtk.org/), you can install it using apt: 
