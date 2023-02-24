@@ -16,6 +16,6 @@ Workaround:
 ```  
 Related: https://github.com/Winterreisender/webview-nodejs/discussions/7 
 
-## 2. Can not set the icon of the window
+## 2. No API for changing the icon of the Window
 
-Related: https://github.com/webview/webview#app-distribution
+Related and Workaround: https://github.com/webview/webview#app-distribution
