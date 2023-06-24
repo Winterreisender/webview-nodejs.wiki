@@ -13,6 +13,8 @@ Linux: [webkitgtk2](https://webkitgtk.org/)
 
 For more information, see [webview#prerequisites](https://github.com/webview/webview#prerequisites)
 
+For webview-nodejs@0.1, Visual Studio C++ Build Tools (for Windows) and Xcode (for macOS) are needed
+
 ## Setup
 
 This section will help you build a basic webview-nodejs application from ground up.
