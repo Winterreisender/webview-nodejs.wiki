@@ -2,7 +2,7 @@
 
 This is a simple tutorial for begginers to use webview-nodejs. webview-nodejs is a Node.js binding to webview, which aims to make web-based desktop apps.
 
-This tutorial is based on webview-nodejs@0.1.3, Node.js@18.12.1 and npm@9.1.2 on Windows 10.
+This tutorial is based on webview-nodejs@0.1.3, Node.js@18.12.1 and npm@9.1.2 on Windows 10. But should work in v0.2~v0.3.
 
 ## Prerequisites
 
