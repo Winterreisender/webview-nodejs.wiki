@@ -7,8 +7,8 @@ This tutorial is based on webview-nodejs@0.1.3, Node.js@18.12.1 and npm@9.1.2 on
 ## Prerequisites
 
 1. `Node.js >= 12.22.0` (`>=10` if using v0.1.x)
-2. Windows: [Webview 2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) and Visual Studio C++ Build Tool
-macOS: Xcode
+2. Windows: [Webview 2 Runtime](https://developer.microsoft.com/en-us/microsoft-edge/webview2/) and Visual Studio C++ Build Tool  
+macOS: Xcode  
 Linux: [webkitgtk2](https://webkitgtk.org/)
 
 For more information, see [webview#prerequisites](https://github.com/webview/webview#prerequisites)
